@@ -1,0 +1,6 @@
+2025-12-23 09:40:58,987 - __main__ - INFO - Bot initialized. Temp dir: C:\TelegramBot2\bot_temp_files
+2025-12-23 09:42:03,781 - __main__ - INFO - Received message from 6545531237: /start...
+2025-12-23 09:42:28,669 - __main__ - INFO - Received message from 6545531237: No text...
+2025-12-23 09:42:28,673 - __main__ - INFO - Document received: AweSun Files.zip (25.4 MB)
+2025-12-23 09:42:29,264 - __main__ - INFO - Starting download: file_id=BQACAgQAAxkBAAOVaUrUgwE1v13B72vZqHywj71eJqsAAm0cAAL5-lhS2NJ8p1p-glM2BA, local_path=bot_temp_files\download_1766511749_p-glM2BA.zip
+2025-12-23 09:42:29,827 - __main__ - ERROR - Telegram API error: HTTP 400

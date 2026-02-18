@@ -1,0 +1,47 @@
+2025-12-23 09:56:37,453 - Bot initialized with token: 8168529870...
+2025-12-23 09:56:37,980 - ✅ Bot connected successfully
+2025-12-23 09:57:04,158 - Handling document from 6545531237
+2025-12-23 09:57:04,159 - Document: AweSun Files.zip, Size: 26613762, ID: BQACAgQAAxkBAAObaUrX7zlrKgMW3McMWCQ7Hk4GEGAAAnwcAAL5-lhSygABzW0HLsmVNgQ
+2025-12-23 09:57:04,725 - Getting file info for: BQACAgQAAxkBAAObaUrX7zlrKgMW3McMWCQ7Hk4GEGAAAnwcAAL5-lhSygABzW0HLsmVNgQ
+2025-12-23 09:57:05,264 - Response status: 400
+2025-12-23 09:57:05,266 - HTTP Error: 400 - {"ok":false,"error_code":400,"description":"Bad Request: file is too big"}
+2025-12-23 10:02:59,139 - Handling document from 6545531237
+2025-12-23 10:02:59,141 - Document: tths.zip, Size: 19721350, ID: BQACAgQAAxkBAAOeaUrZUiSyjk4kZv6AaOI2e5QevaAAAk4aAAI4olhS1DGSSiWQdXg2BA
+2025-12-23 10:02:59,696 - Getting file info for: BQACAgQAAxkBAAOeaUrZUiSyjk4kZv6AaOI2e5QevaAAAk4aAAI4olhS1DGSSiWQdXg2BA
+2025-12-23 10:03:01,640 - Response status: 200
+2025-12-23 10:03:01,641 - API Response: {
+  "ok": true,
+  "result": {
+    "file_id": "BQACAgQAAxkBAAOeaUrZUiSyjk4kZv6AaOI2e5QevaAAAk4aAAI4olhS1DGSSiWQdXg2BA",
+    "file_unique_id": "AgADThoAAjiiWFI",
+    "file_size": 19721350,
+    "file_path": "documents/file_0.zip"
+  }
+}
+2025-12-23 10:03:01,643 - File info obtained: {
+  "file_id": "BQACAgQAAxkBAAOeaUrZUiSyjk4kZv6AaOI2e5QevaAAAk4aAAI4olhS1DGSSiWQdXg2BA",
+  "file_unique_id": "AgADThoAAjiiWFI",
+  "file_size": 19721350,
+  "file_path": "documents/file_0.zip"
+}
+2025-12-23 10:03:02,255 - Download URL: https://api.telegram.org/file/bot8168529870:AAHF8wFkQDcgTQTBLej96IMq_Q91YpMrWug/documents/file_0.zip
+2025-12-23 10:03:03,503 - File size: 19721350 bytes
+2025-12-23 10:03:03,904 - Downloaded: 1048576/19721350 bytes (5.3%)
+2025-12-23 10:03:03,987 - Downloaded: 2097152/19721350 bytes (10.6%)
+2025-12-23 10:03:04,019 - Downloaded: 3145728/19721350 bytes (16.0%)
+2025-12-23 10:03:04,073 - Downloaded: 4194304/19721350 bytes (21.3%)
+2025-12-23 10:03:04,105 - Downloaded: 5242880/19721350 bytes (26.6%)
+2025-12-23 10:03:04,137 - Downloaded: 6291456/19721350 bytes (31.9%)
+2025-12-23 10:03:04,171 - Downloaded: 7340032/19721350 bytes (37.2%)
+2025-12-23 10:03:04,204 - Downloaded: 8388608/19721350 bytes (42.5%)
+2025-12-23 10:03:04,236 - Downloaded: 9437184/19721350 bytes (47.9%)
+2025-12-23 10:03:04,268 - Downloaded: 10485760/19721350 bytes (53.2%)
+2025-12-23 10:03:04,302 - Downloaded: 11534336/19721350 bytes (58.5%)
+2025-12-23 10:03:04,334 - Downloaded: 12582912/19721350 bytes (63.8%)
+2025-12-23 10:03:04,366 - Downloaded: 13631488/19721350 bytes (69.1%)
+2025-12-23 10:03:04,400 - Downloaded: 14680064/19721350 bytes (74.4%)
+2025-12-23 10:03:04,432 - Downloaded: 15728640/19721350 bytes (79.8%)
+2025-12-23 10:03:04,464 - Downloaded: 16777216/19721350 bytes (85.1%)
+2025-12-23 10:03:04,498 - Downloaded: 17825792/19721350 bytes (90.4%)
+2025-12-23 10:03:04,530 - Downloaded: 18874368/19721350 bytes (95.7%)
+2025-12-23 10:03:04,557 - Download complete. Actual size: 19721350 bytes

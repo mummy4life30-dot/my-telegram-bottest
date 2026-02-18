@@ -1,0 +1,70 @@
+2025-12-23 09:00:54,629 - INFO - Checking requirements...
+2025-12-23 09:00:55,802 - INFO - Required:
+2025-12-23 09:00:55,804 - INFO -    [OK] Python 3.6+
+2025-12-23 09:00:55,804 - INFO -    [OK] Internet connection
+2025-12-23 09:00:55,805 - INFO -    [OK] requests library
+2025-12-23 09:00:55,805 - INFO -    [OK] Write permissions
+2025-12-23 09:00:55,805 - INFO - Optional (for better PDF processing):
+2025-12-23 09:00:55,807 - WARNING -    [WARN] pdftotext (poppler)
+2025-12-23 09:00:55,808 - INFO -    [OK] PyPDF2 library
+2025-12-23 09:00:55,808 - INFO - 
+Bot is running... (Press Ctrl+C to stop)
+2025-12-23 09:00:55,808 - INFO - Send /start to your bot to begin
+2025-12-23 09:00:55,808 - INFO - Temp directory: C:\TelegramBot2\temp_files
+2025-12-23 09:00:55,811 - INFO - Log file: C:\TelegramBot2\bot.log
+2026-02-15 06:52:07,211 - telethon.crypto.libssl - INFO - Failed to load SSL library: <class 'OSError'> (no library called "ssl" found)
+2026-02-15 06:52:07,213 - telethon.crypto.aes - INFO - cryptg module not installed and libssl not found, falling back to (slower) Python encryption
+2026-02-15 06:52:09,727 - telethon.network.mtprotosender - INFO - Connecting to 149.154.167.92:443/TcpFull...
+2026-02-15 06:52:09,808 - telethon.network.mtprotosender - INFO - Connection to 149.154.167.92:443/TcpFull complete!
+2026-02-15 06:52:33,458 - __main__ - ERROR - Error getting user memory: no such column: total_processing_time
+2026-02-15 06:53:40,446 - telethon.client.downloads - INFO - Starting direct file download in chunks of 131072 at 0, stride 131072
+2026-02-15 06:56:59,662 - telethon.client.users - WARNING - Telegram is having internal issues TimeoutError: Timeout while fetching data (caused by GetFileRequest)
+2026-02-15 06:57:07,358 - telethon.client.users - WARNING - Telegram is having internal issues TimeoutError: Timeout while fetching data (caused by GetFileRequest)
+2026-02-15 06:57:15,750 - telethon.client.users - WARNING - Telegram is having internal issues TimeoutError: Timeout while fetching data (caused by GetFileRequest)
+2026-02-15 06:57:22,849 - telethon.client.users - WARNING - Telegram is having internal issues TimeoutError: Timeout while fetching data (caused by GetFileRequest)
+2026-02-15 06:57:30,646 - telethon.client.users - WARNING - Telegram is having internal issues TimeoutError: Timeout while fetching data (caused by GetFileRequest)
+2026-02-15 06:57:37,785 - telethon.client.users - WARNING - Telegram is having internal issues TimeoutError: Timeout while fetching data (caused by GetFileRequest)
+2026-02-15 06:57:44,944 - telethon.client.users - WARNING - Telegram is having internal issues TimeoutError: Timeout while fetching data (caused by GetFileRequest)
+2026-02-15 06:57:52,061 - telethon.client.users - WARNING - Telegram is having internal issues TimeoutError: Timeout while fetching data (caused by GetFileRequest)
+2026-02-15 06:57:59,176 - telethon.client.users - WARNING - Telegram is having internal issues TimeoutError: Timeout while fetching data (caused by GetFileRequest)
+2026-02-15 06:58:06,261 - telethon.client.users - WARNING - Telegram is having internal issues TimeoutError: Timeout while fetching data (caused by GetFileRequest)
+2026-02-15 06:58:08,263 - telethon.client.updates - ERROR - Unhandled exception on main_handler
+Traceback (most recent call last):
+  File "C:\Program Files\Python314\Lib\site-packages\telethon\client\updates.py", line 574, in _dispatch_update
+    await callback(event)
+  File "C:\TelegramBot2\bot1.py", line 2132, in main_handler
+    await event.download_media(file=str(zip_path))
+  File "C:\Program Files\Python314\Lib\site-packages\telethon\tl\custom\message.py", line 920, in download_media
+    return await self._client.download_media(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\site-packages\telethon\client\downloads.py", line 441, in download_media
+    return await self._download_document(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        media, file, date, thumb, progress_callback, msg_data
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Program Files\Python314\Lib\site-packages\telethon\client\downloads.py", line 932, in _download_document
+    result = await self._download_file(
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<10 lines>...
+    )
+    ^
+  File "C:\Program Files\Python314\Lib\site-packages\telethon\client\downloads.py", line 566, in _download_file
+    async for chunk in self._iter_download(
+    ...<10 lines>...
+                await r
+  File "C:\Program Files\Python314\Lib\site-packages\telethon\requestiter.py", line 74, in __anext__
+    if await self._load_next_chunk():
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\site-packages\telethon\client\downloads.py", line 79, in _load_next_chunk
+    cur = await self._request()
+          ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\site-packages\telethon\client\downloads.py", line 89, in _request
+    result = await self._client._call(self._sender, self.request)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\Python314\Lib\site-packages\telethon\client\users.py", line 139, in _call
+    raise ValueError('Request was unsuccessful {} time(s)'
+                     .format(attempt))
+ValueError: Request was unsuccessful 6 time(s)
+2026-02-15 07:01:37,000 - __main__ - ERROR - Error getting user memory: no such column: total_processing_time
